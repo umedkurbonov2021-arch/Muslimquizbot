@@ -1,2 +1,0 @@
-# Muslimquizbot
-Muslimquizbot
